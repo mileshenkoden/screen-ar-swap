@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+.AppleDouble
+.Spotlight-V100
+
+# Xcode / Swift
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Android / Gradle
+.gradle/
+.cxx/
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+local.properties
+*.apk
+*.aab
+
+# Signing & secrets
+*.jks
+*.keystore
+keystore.properties
+*.p12
+*.pem
+.env
+.env.*
+
+# Build outputs & local toolchains
+bin/
+dist/
+.tools/
+third_party/apriltag/
+*.log
+
+# Local artifacts / tooling
+problem*.jpg
+.serena/
+.claude/settings.local.json
+.claude/budget.json
